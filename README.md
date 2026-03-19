@@ -107,3 +107,4 @@ The model was trained on a synthetic dataset of 1,200 Nigerian student records.
   * **Name:** Jolayemi Nurudeen
   * **3MTT Fellow ID:** FE/23/1367021
   * **Track:** AI/ML - NextGen Cohort 4
+  * **Project Link:** [Scholar Safe Nigeria](https://scholarsafenigeria-gznmreqmsp6mdi7zgrhv8y.streamlit.app/)

@@ -97,7 +97,7 @@ scholarsafe_nigeria/
 The model was trained on a synthetic dataset of 1,200 Nigerian student records.
 
   * **Evaluation:** Multiple models were compared, including Logistic Regression and Random Forest.
-  * **Performance:** The **Logistic Regression** model was selected as the primary deployment model based on its cross-validation ROC-AUC score of approximately **0.68**.
+  * **Performance:** The **Logistic Regression** model was selected as the primary deployment model based on its cross-validation ROC-AUC score of approximately **0.827**.
   * **Feature Engineering:** Includes derived metrics like `vulnerability_index` and `academic_distress` to capture complex risk factors.
 
 -----
